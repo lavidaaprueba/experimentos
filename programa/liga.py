@@ -1,12 +1,13 @@
 """Núcleo de la Liga del Tablero: jugadores, clasificación, réplicas y escritura de resultados.
 
-Cada partida vive en sim/epNN.py y define:
+Cada experimento vive en programa/epNN.py (en esta misma carpeta) y define:
     ID, TITULO, MODELO, FUENTE, REGLAS (texto de la tarjeta de reglas), REPLICAS (int)
     jugar(seed: int, detalle: bool = False) -> {"scores": {jugador: float}, "datos": {...}}
 "scores": cuanto más alto, mejor. "datos" (solo con detalle=True): series e hitos para el guion y el montaje.
 
-    python correr.py 1 2 3      # ejecuta esas partidas
-    python correr.py todas      # ejecuta todas y reescribe resultados/LIGA.md
+    cd programa
+    python liga.py 1            # juega el experimento 01 y vuelve a escribir resultados/ep01.json
+    python liga.py 2            # lo mismo con 2, 3 y 6: cada número juega su experimento y escribe su resultados/epNN.json
 """
 from __future__ import annotations
 
