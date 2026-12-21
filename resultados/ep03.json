@@ -1,0 +1,278 @@
+{
+ "ep": 3,
+ "titulo": "Talento contra suerte",
+ "modelo": "Modelo «Talent vs Luck»: 1.000 carreras de 40 años con golpes de suerte y de mala suerte",
+ "fuente": "Pluchino, A., Biondo, A. E. y Rapisarda, A. (2018). Talent versus Luck: The Role of Randomness in Success and Failure. Advances in Complex Systems 21(3-4), 1850014. Premio Ig Nobel de Economía 2022.",
+ "reglas": "Un tablero de 201 x 201 casillas con 1.000 peones quietos. Todos empiezan con 10 monedas.\nEl talento de cada peón va de 0 a 1 y se reparte en campana: media 0,6 y desviación 0,1 (la mayoría, cerca de la media).\nPor el tablero vagan 500 fichas: 250 verdes (suerte) y 250 rojas (mala suerte). Cada medio año se mueven 2 casillas en una dirección al azar.\nLa partida dura 40 años: 80 turnos. Si una ficha verde pasa a menos de 1 casilla de un peón, este DOBLA su dinero, pero solo con probabilidad igual a su talento.\nSi le pasa una roja, pierde la MITAD. Nadie puede hacer nada más: el talento solo sirve para aprovechar la suerte.\nLos ocho jugadores son ocho de esos 1.000 peones. Solo cambia su talento: Sabúho 0,90; Migú 0,80; Tibrón 0,70; Zorín 0,65; Loreco 0,60; Paluz 0,55; Muroca 0,50; Dazar 0,30.",
+ "oficial": {
+  "semilla": 1003,
+  "scores": {
+   "hormiga": 40.0,
+   "tiburon": 1.25,
+   "eco": 5.0,
+   "paloma": 10.0,
+   "zorro": 0.625,
+   "dado": 40.0,
+   "buho": 10.0,
+   "mula": 10.0
+  },
+  "puestos": {
+   "hormiga": 1.5,
+   "tiburon": 7.0,
+   "eco": 6.0,
+   "paloma": 4.0,
+   "zorro": 8.0,
+   "dado": 1.5,
+   "buho": 4.0,
+   "mula": 4.0
+  },
+  "datos": {
+   "mas_rico": {
+    "capital": 10240.0,
+    "talento": 0.6306,
+    "suertes": 11,
+    "malas": 0,
+    "puesto_por_talento_entre_1000": 369
+   },
+   "mas_talentoso_de_los_1000": {
+    "talento": 0.9,
+    "capital": 10.0,
+    "puesto_riqueza": 262
+   },
+   "los_20_mas_ricos_tienen_pct_del_total": 57.8,
+   "el_20pct_mas_rico_tiene_pct": 83.2,
+   "peones_con_menos_de_10_monedas_pct": 46.2,
+   "ocho": {
+    "hormiga": {
+     "talento": 0.8,
+     "capital": 40.0,
+     "suertes": 2,
+     "malas": 0,
+     "puesto_entre_1000": 62
+    },
+    "tiburon": {
+     "talento": 0.7,
+     "capital": 1.25,
+     "suertes": 1,
+     "malas": 3,
+     "puesto_entre_1000": 833
+    },
+    "eco": {
+     "talento": 0.6,
+     "capital": 5.0,
+     "suertes": 1,
+     "malas": 2,
+     "puesto_entre_1000": 539
+    },
+    "paloma": {
+     "talento": 0.55,
+     "capital": 10.0,
+     "suertes": 2,
+     "malas": 0,
+     "puesto_entre_1000": 262
+    },
+    "zorro": {
+     "talento": 0.65,
+     "capital": 0.625,
+     "suertes": 0,
+     "malas": 4,
+     "puesto_entre_1000": 905
+    },
+    "dado": {
+     "talento": 0.3,
+     "capital": 40.0,
+     "suertes": 2,
+     "malas": 0,
+     "puesto_entre_1000": 62
+    },
+    "buho": {
+     "talento": 0.9,
+     "capital": 10.0,
+     "suertes": 1,
+     "malas": 1,
+     "puesto_entre_1000": 262
+    },
+    "mula": {
+     "talento": 0.5,
+     "capital": 10.0,
+     "suertes": 0,
+     "malas": 0,
+     "puesto_entre_1000": 262
+    }
+   },
+   "serie_ocho_cada_5_anos": {
+    "hormiga": [
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     20.0,
+     40.0,
+     40.0,
+     40.0
+    ],
+    "tiburon": [
+     10.0,
+     5.0,
+     1.25,
+     1.25,
+     1.25,
+     1.25,
+     1.25,
+     1.25,
+     1.25
+    ],
+    "eco": [
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     20.0,
+     20.0,
+     5.0,
+     5.0
+    ],
+    "paloma": [
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0
+    ],
+    "zorro": [
+     10.0,
+     10.0,
+     2.5,
+     1.25,
+     1.25,
+     1.25,
+     0.625,
+     0.625,
+     0.625
+    ],
+    "dado": [
+     10.0,
+     10.0,
+     10.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0,
+     40.0
+    ],
+    "buho": [
+     10.0,
+     10.0,
+     20.0,
+     20.0,
+     20.0,
+     20.0,
+     10.0,
+     10.0,
+     10.0
+    ],
+    "mula": [
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0,
+     10.0
+    ]
+   }
+  }
+ },
+ "replicas": {
+  "n": 1000,
+  "puesto_medio": {
+   "hormiga": 4.2445,
+   "tiburon": 4.2615,
+   "eco": 4.5345,
+   "paloma": 4.62,
+   "zorro": 4.3935,
+   "dado": 5.1005,
+   "buho": 4.2195,
+   "mula": 4.626
+  },
+  "gana_pct": {
+   "hormiga": 12.7,
+   "tiburon": 11.0,
+   "eco": 9.0,
+   "paloma": 7.8,
+   "zorro": 8.5,
+   "dado": 1.9,
+   "buho": 14.8,
+   "mula": 6.0
+  },
+  "mediana": {
+   "hormiga": 10.0,
+   "tiburon": 10.0,
+   "eco": 10.0,
+   "paloma": 10.0,
+   "zorro": 10.0,
+   "dado": 5.0,
+   "buho": 10.0,
+   "mula": 10.0
+  },
+  "media": {
+   "hormiga": 41.3181,
+   "tiburon": 36.325,
+   "eco": 25.7904,
+   "paloma": 25.1267,
+   "zorro": 27.3597,
+   "dado": 9.1849,
+   "buho": 79.7658,
+   "mula": 17.2727
+  },
+  "p10": {
+   "hormiga": 1.25,
+   "tiburon": 1.25,
+   "eco": 1.25,
+   "paloma": 0.625,
+   "zorro": 0.625,
+   "dado": 0.625,
+   "buho": 1.25,
+   "mula": 1.25
+  },
+  "p90": {
+   "hormiga": 80.0,
+   "tiburon": 40.0,
+   "eco": 40.0,
+   "paloma": 40.0,
+   "zorro": 40.0,
+   "dado": 20.0,
+   "buho": 80.0,
+   "mula": 40.0
+  }
+ },
+ "clasificacion": [
+  "buho",
+  "hormiga",
+  "tiburon",
+  "zorro",
+  "eco",
+  "paloma",
+  "mula",
+  "dado"
+ ],
+ "puntos": {
+  "buho": 10.0,
+  "hormiga": 8.0,
+  "tiburon": 6.0,
+  "zorro": 5.0,
+  "eco": 4.0,
+  "paloma": 3.0,
+  "mula": 2.0,
+  "dado": 1.0
+ }
+}
