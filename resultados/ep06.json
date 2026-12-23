@@ -1,0 +1,531 @@
+{
+ "ep": 6,
+ "titulo": "La ciudad que se dividió sola",
+ "modelo": "Modelo de segregación de Schelling: ocho ciudades de 50 x 50 con ocho formas de elegir vecinos",
+ "fuente": "Schelling, T. C. (1971). Dynamic Models of Segregation. Journal of Mathematical Sociology 1(2), 143-186; Schelling, T. C. (1978). Micromotives and Macrobehavior. Norton. Premio Nobel de Economía 2005.",
+ "reglas": "Ocho ciudades idénticas de 50 x 50 casas. En cada una: 2.250 peones (la mitad REDONDOS y la mitad CUADRADOS) y 250 casas vacías, repartidos al azar.\nAl empezar, cada peón tiene de media la mitad de sus vecinos de su misma forma: ciudad totalmente mezclada.\nCada peón mira a sus vecinos (las 8 casas de alrededor). Si no está contento, se muda a una casa vacía donde sí lo esté\n(prueba hasta 30 casas vacías al azar; si ninguna le sirve, se queda en la última que probó). La partida dura 60 semanas.\nEn cada ciudad TODOS los peones siguen la regla de un jugador:\nPaluz: le da igual la forma de sus vecinos. Migú: pide que al menos 1 de cada 5 vecinos sea de su forma. Loreco: pide 1 de cada 3.\nMuroca: pide la mitad. Tibrón: pide 3 de cada 4. Zorín: pide 1 de cada 3 y, al mudarse, elige de las 30 casas la que tiene MÁS vecinos de su forma.\nSabúho: busca la mezcla; solo está contento si entre el 30 % y el 70 % de sus vecinos es de su forma.\nDazar: pide 1 de cada 3 pero, además, cada semana la mitad de los peones se muda al azar, esté contenta o no.\nPuntuación de cada ciudad: MEZCLA final (100 menos el porcentaje medio de vecinos de la misma forma) menos el porcentaje de peones descontentos al final.",
+ "oficial": {
+  "semilla": 1006,
+  "scores": {
+   "hormiga": 42.5869,
+   "tiburon": 1.3615,
+   "eco": 24.2088,
+   "paloma": 49.6947,
+   "zorro": 20.7167,
+   "dado": 29.0412,
+   "buho": 30.317,
+   "mula": 14.1962
+  },
+  "puestos": {
+   "hormiga": 2.0,
+   "tiburon": 8.0,
+   "eco": 5.0,
+   "paloma": 1.0,
+   "zorro": 6.0,
+   "dado": 4.0,
+   "buho": 3.0,
+   "mula": 7.0
+  },
+  "datos": {
+   "hormiga": {
+    "vecinos_de_la_misma_forma_al_final_pct": 57.4,
+    "descontentos_al_final_pct": 0.0,
+    "mudanzas_totales": 152,
+    "por_semana": [
+     {
+      "semana": 0,
+      "misma_forma_pct": 50.0,
+      "descontentos_pct": 5.8
+     },
+     {
+      "semana": 1,
+      "misma_forma_pct": 56.1,
+      "descontentos_pct": 0.8
+     },
+     {
+      "semana": 2,
+      "misma_forma_pct": 57.2,
+      "descontentos_pct": 0.1
+     },
+     {
+      "semana": 3,
+      "misma_forma_pct": 57.4,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 5,
+      "misma_forma_pct": 57.4,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 10,
+      "misma_forma_pct": 57.4,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 20,
+      "misma_forma_pct": 57.4,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 40,
+      "misma_forma_pct": 57.4,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 60,
+      "misma_forma_pct": 57.4,
+      "descontentos_pct": 0.0
+     }
+    ]
+   },
+   "tiburon": {
+    "vecinos_de_la_misma_forma_al_final_pct": 98.6,
+    "descontentos_al_final_pct": 0.0,
+    "mudanzas_totales": 5005,
+    "por_semana": [
+     {
+      "semana": 0,
+      "misma_forma_pct": 50.1,
+      "descontentos_pct": 89.5
+     },
+     {
+      "semana": 1,
+      "misma_forma_pct": 73.7,
+      "descontentos_pct": 41.6
+     },
+     {
+      "semana": 2,
+      "misma_forma_pct": 83.3,
+      "descontentos_pct": 25.0
+     },
+     {
+      "semana": 3,
+      "misma_forma_pct": 88.5,
+      "descontentos_pct": 16.4
+     },
+     {
+      "semana": 5,
+      "misma_forma_pct": 93.4,
+      "descontentos_pct": 8.9
+     },
+     {
+      "semana": 10,
+      "misma_forma_pct": 96.5,
+      "descontentos_pct": 3.9
+     },
+     {
+      "semana": 20,
+      "misma_forma_pct": 98.1,
+      "descontentos_pct": 0.8
+     },
+     {
+      "semana": 40,
+      "misma_forma_pct": 98.5,
+      "descontentos_pct": 0.2
+     },
+     {
+      "semana": 60,
+      "misma_forma_pct": 98.6,
+      "descontentos_pct": 0.0
+     }
+    ]
+   },
+   "eco": {
+    "vecinos_de_la_misma_forma_al_final_pct": 75.8,
+    "descontentos_al_final_pct": 0.0,
+    "mudanzas_totales": 530,
+    "por_semana": [
+     {
+      "semana": 0,
+      "misma_forma_pct": 50.6,
+      "descontentos_pct": 17.0
+     },
+     {
+      "semana": 1,
+      "misma_forma_pct": 68.8,
+      "descontentos_pct": 3.5
+     },
+     {
+      "semana": 2,
+      "misma_forma_pct": 73.5,
+      "descontentos_pct": 1.0
+     },
+     {
+      "semana": 3,
+      "misma_forma_pct": 74.8,
+      "descontentos_pct": 0.4
+     },
+     {
+      "semana": 5,
+      "misma_forma_pct": 75.6,
+      "descontentos_pct": 0.1
+     },
+     {
+      "semana": 10,
+      "misma_forma_pct": 75.8,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 20,
+      "misma_forma_pct": 75.8,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 40,
+      "misma_forma_pct": 75.8,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 60,
+      "misma_forma_pct": 75.8,
+      "descontentos_pct": 0.0
+     }
+    ]
+   },
+   "paloma": {
+    "vecinos_de_la_misma_forma_al_final_pct": 50.3,
+    "descontentos_al_final_pct": 0.0,
+    "mudanzas_totales": 0,
+    "por_semana": [
+     {
+      "semana": 0,
+      "misma_forma_pct": 50.3,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 1,
+      "misma_forma_pct": 50.3,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 2,
+      "misma_forma_pct": 50.3,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 3,
+      "misma_forma_pct": 50.3,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 5,
+      "misma_forma_pct": 50.3,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 10,
+      "misma_forma_pct": 50.3,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 20,
+      "misma_forma_pct": 50.3,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 40,
+      "misma_forma_pct": 50.3,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 60,
+      "misma_forma_pct": 50.3,
+      "descontentos_pct": 0.0
+     }
+    ]
+   },
+   "zorro": {
+    "vecinos_de_la_misma_forma_al_final_pct": 79.3,
+    "descontentos_al_final_pct": 0.0,
+    "mudanzas_totales": 519,
+    "por_semana": [
+     {
+      "semana": 0,
+      "misma_forma_pct": 50.4,
+      "descontentos_pct": 16.4
+     },
+     {
+      "semana": 1,
+      "misma_forma_pct": 71.0,
+      "descontentos_pct": 3.3
+     },
+     {
+      "semana": 2,
+      "misma_forma_pct": 76.5,
+      "descontentos_pct": 1.3
+     },
+     {
+      "semana": 3,
+      "misma_forma_pct": 78.2,
+      "descontentos_pct": 0.5
+     },
+     {
+      "semana": 5,
+      "misma_forma_pct": 79.3,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 10,
+      "misma_forma_pct": 79.3,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 20,
+      "misma_forma_pct": 79.3,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 40,
+      "misma_forma_pct": 79.3,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 60,
+      "misma_forma_pct": 79.3,
+      "descontentos_pct": 0.0
+     }
+    ]
+   },
+   "dado": {
+    "vecinos_de_la_misma_forma_al_final_pct": 57.5,
+    "descontentos_al_final_pct": 13.5,
+    "mudanzas_totales": 76757,
+    "por_semana": [
+     {
+      "semana": 0,
+      "misma_forma_pct": 50.0,
+      "descontentos_pct": 17.6
+     },
+     {
+      "semana": 1,
+      "misma_forma_pct": 55.8,
+      "descontentos_pct": 12.5
+     },
+     {
+      "semana": 2,
+      "misma_forma_pct": 54.1,
+      "descontentos_pct": 15.2
+     },
+     {
+      "semana": 3,
+      "misma_forma_pct": 56.5,
+      "descontentos_pct": 15.0
+     },
+     {
+      "semana": 5,
+      "misma_forma_pct": 57.7,
+      "descontentos_pct": 13.3
+     },
+     {
+      "semana": 10,
+      "misma_forma_pct": 56.0,
+      "descontentos_pct": 13.1
+     },
+     {
+      "semana": 20,
+      "misma_forma_pct": 56.4,
+      "descontentos_pct": 13.5
+     },
+     {
+      "semana": 40,
+      "misma_forma_pct": 57.3,
+      "descontentos_pct": 13.9
+     },
+     {
+      "semana": 60,
+      "misma_forma_pct": 57.5,
+      "descontentos_pct": 13.5
+     }
+    ]
+   },
+   "buho": {
+    "vecinos_de_la_misma_forma_al_final_pct": 49.3,
+    "descontentos_al_final_pct": 20.4,
+    "mudanzas_totales": 33157,
+    "por_semana": [
+     {
+      "semana": 0,
+      "misma_forma_pct": 50.1,
+      "descontentos_pct": 34.7
+     },
+     {
+      "semana": 1,
+      "misma_forma_pct": 50.5,
+      "descontentos_pct": 28.0
+     },
+     {
+      "semana": 2,
+      "misma_forma_pct": 50.3,
+      "descontentos_pct": 24.8
+     },
+     {
+      "semana": 3,
+      "misma_forma_pct": 49.8,
+      "descontentos_pct": 24.9
+     },
+     {
+      "semana": 5,
+      "misma_forma_pct": 50.3,
+      "descontentos_pct": 25.3
+     },
+     {
+      "semana": 10,
+      "misma_forma_pct": 49.8,
+      "descontentos_pct": 23.5
+     },
+     {
+      "semana": 20,
+      "misma_forma_pct": 50.0,
+      "descontentos_pct": 22.4
+     },
+     {
+      "semana": 40,
+      "misma_forma_pct": 49.6,
+      "descontentos_pct": 22.7
+     },
+     {
+      "semana": 60,
+      "misma_forma_pct": 49.3,
+      "descontentos_pct": 20.4
+     }
+    ]
+   },
+   "mula": {
+    "vecinos_de_la_misma_forma_al_final_pct": 85.8,
+    "descontentos_al_final_pct": 0.0,
+    "mudanzas_totales": 995,
+    "por_semana": [
+     {
+      "semana": 0,
+      "misma_forma_pct": 49.9,
+      "descontentos_pct": 41.2
+     },
+     {
+      "semana": 1,
+      "misma_forma_pct": 78.0,
+      "descontentos_pct": 5.5
+     },
+     {
+      "semana": 2,
+      "misma_forma_pct": 83.5,
+      "descontentos_pct": 1.5
+     },
+     {
+      "semana": 3,
+      "misma_forma_pct": 84.7,
+      "descontentos_pct": 0.7
+     },
+     {
+      "semana": 5,
+      "misma_forma_pct": 85.7,
+      "descontentos_pct": 0.1
+     },
+     {
+      "semana": 10,
+      "misma_forma_pct": 85.8,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 20,
+      "misma_forma_pct": 85.8,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 40,
+      "misma_forma_pct": 85.8,
+      "descontentos_pct": 0.0
+     },
+     {
+      "semana": 60,
+      "misma_forma_pct": 85.8,
+      "descontentos_pct": 0.0
+     }
+    ]
+   }
+  }
+ },
+ "replicas": {
+  "n": 20,
+  "puesto_medio": {
+   "hormiga": 2.0,
+   "tiburon": 8.0,
+   "eco": 4.85,
+   "paloma": 1.0,
+   "zorro": 6.0,
+   "dado": 3.2,
+   "buho": 3.95,
+   "mula": 7.0
+  },
+  "gana_pct": {
+   "hormiga": 0.0,
+   "tiburon": 0.0,
+   "eco": 0.0,
+   "paloma": 100.0,
+   "zorro": 0.0,
+   "dado": 0.0,
+   "buho": 0.0,
+   "mula": 0.0
+  },
+  "mediana": {
+   "hormiga": 43.3048,
+   "tiburon": 1.5148,
+   "eco": 25.9013,
+   "paloma": 50.0409,
+   "zorro": 21.2335,
+   "dado": 29.7831,
+   "buho": 28.5619,
+   "mula": 13.4549
+  },
+  "media": {
+   "hormiga": 43.2513,
+   "tiburon": 1.5297,
+   "eco": 25.701,
+   "paloma": 50.0492,
+   "zorro": 20.9109,
+   "dado": 29.8194,
+   "buho": 28.0513,
+   "mula": 13.5954
+  },
+  "p10": {
+   "hormiga": 41.9539,
+   "tiburon": 1.3615,
+   "eco": 24.1087,
+   "paloma": 49.2391,
+   "zorro": 19.4562,
+   "dado": 28.9819,
+   "buho": 25.5046,
+   "mula": 12.8336
+  },
+  "p90": {
+   "hormiga": 44.3814,
+   "tiburon": 1.6873,
+   "eco": 26.6499,
+   "paloma": 50.7161,
+   "zorro": 22.203,
+   "dado": 30.6707,
+   "buho": 30.2336,
+   "mula": 14.6891
+  }
+ },
+ "clasificacion": [
+  "paloma",
+  "hormiga",
+  "dado",
+  "buho",
+  "eco",
+  "zorro",
+  "mula",
+  "tiburon"
+ ],
+ "puntos": {
+  "paloma": 10.0,
+  "hormiga": 8.0,
+  "dado": 6.0,
+  "buho": 5.0,
+  "eco": 4.0,
+  "zorro": 3.0,
+  "mula": 2.0,
+  "tiburon": 1.0
+ }
+}
